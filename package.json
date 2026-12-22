@@ -2,13 +2,13 @@
   "name": "notam-alerter",
   "version": "0.1.0",
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20230404.0",
+    "@cloudflare/workers-types": "^5.20261216.1",
     "typescript": "^5.0.4",
-    "wrangler": "2.17.0"
+    "wrangler": "4.175.0"
   },
   "private": true,
   "scripts": {
     "start": "wrangler dev",
-    "deploy": "wrangler publish"
+    "deploy": "wrangler deploy"
   }
 }
