@@ -1,5 +1,8 @@
 # NOTAM-alerter
 
+> [!WARNING]
+> This tool is no longer being maintained or used. It sends email through MailChannels' free service for Cloudflare Workers, which was [shut down in August 2024](https://support.mailchannels.com/hc/en-us/articles/26814255454093-End-of-Life-Notice-Cloudflare-Workers).
+
 A simple tool for sending alerts about new opening hours and runway closures based on NOTAMs for given airports.
 
 Built with Wrangler and TypeScript, running on Cloudflare Workers and using Mailchannels.
